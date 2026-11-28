@@ -13,6 +13,8 @@ A UiPath workflow reads every invoice in a Google Drive folder and extracts the 
 
 **Output:** a clean five-column report (invoice number, supplier, due date, total amount, purchase description) with no manual data entry.
 
+![UiPath RPA workflow diagram](screenshots/workflow-diagram.png)
+
 ## Benefits
 
 - **Saves time:** nobody opens, reads, and retypes each invoice.
